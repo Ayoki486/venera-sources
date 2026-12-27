@@ -29,4 +29,6 @@ Venera → 漫画源 → 从文件添加 → 选 `.js`。
 
 ## 许可
 
-[MIT](LICENSE)。书源代码自行维护，与各站点无隶属关系；内容版权归原权利人所有。
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，SPDX: `LicenseRef-MITNC-1.0`）：除排除方外，授权与 MIT 相同；Anthropic 及其关联方、Claude 系列产品与爬虫不在授权范围内。这是 source-available 许可，不是 OSI 意义上的开源许可。
+
+书源代码自行维护，与各站点无隶属关系；内容版权归原权利人所有。
