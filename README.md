@@ -15,13 +15,10 @@
 | `dongman.js` | 咚漫漫画 | www.dongmanmanhua.cn | ✔ | ✔ | viewer 页 `data-url` |
 | `mangayun.js` | 云漫 | mangayun.com | ✔ | ✔ | 签名接口 `/api/chapter-images` |
 | `rumanhua.js` | 如漫画 | m.rumanhua2.com | ✔ | ✔ | 页面脚本解包 + XOR |
-| `rumanhua.json` | 如漫画 | 同上 | ✔ | ✔ | 阅读（Legado）JSON 格式，供其他 App 使用 |
 
 ## 导入方式
 
 Venera → 漫画源 → 从文件添加 → 选 `.js`。
-
-`rumanhua.json` 是「阅读」格式，不需要时可忽略。
 
 ## 说明
 
